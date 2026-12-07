@@ -131,6 +131,7 @@ Get the latest version from the **[Releases page](https://github.com/kurohige/AB
 - **Needs** Windows 10 or 11, 64-bit.
 - **Windows SmartScreen** may warn the first time, because the app is not code-signed. Choose **More info**, then **Run anyway**.
 - **SHA-256**: each release lists a fingerprint for both files. To check that your download is exactly the file published here, run `Get-FileHash .\Runo_<version>_x64-setup.exe` in PowerShell and compare the result with the one on the release page.
+- **Antivirus warnings**: a few antivirus programs flag unsigned installers based on guesswork. You'll see names containing "Gen", "Heur" or "Adware". Runo contains no adware or tracking: on [VirusTotal](https://www.virustotal.com/gui/file/c4986805eeb953a3490a91196d50b3eab3ece248e4e836302d75d1f5d6011eb2), only 1 of about 70 engines flags the 2.0.0 installer, with a generic name. If your file's SHA-256 matches the release page, it's the one published here. Download Runo only from this page, because copies on other download sites may be repackaged.
 - **Coming from ABPlayer?** Install Runo over it; there is no need to uninstall ABPlayer first. Runo uses ABPlayer's data folder, so your library, places, bookmarks, ratings and tier lists are there when it opens.
 
 ## Runo on your phone
