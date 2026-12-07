@@ -69,6 +69,14 @@
 - When you listened to the same book on both since they last synced, Runo takes the latest place, or asks you, as you prefer.
 - **It is a preview.** Google is still reviewing Runo's sign-in, so only invited testers can turn sync on for now. To be one, [open an issue](https://github.com/kurohige/ABPlayer/issues/new?title=Sync%20tester) titled **Sync tester** (do not put your email address in it; I will reply there and we take it from there privately). Everything else in Runo works without it.
 
+#### How sync works
+
+- **Where it goes**: Runo writes a few small files to a hidden Runo folder in your Google Drive. You can't see that folder in Drive, and Runo can't see anything else there. Each device writes its own files: its place in each book, its list of books (titles and lengths, never file names or paths), each book's details, tags, ratings and tier lists, and small covers. Audio never leaves your computer. Notes, quotes, bookmarks, collections, settings and statistics stay on the device.
+- **When your place is saved to Drive**: when you pause, every minute while a book plays, and when you close Runo. Changes to details, tags, ratings and tier lists are sent when you make them. Without internet, everything waits and is sent later.
+- **When Runo checks for your other device's place**: when it starts, when its window comes back into focus, and when you press play. On play it waits at most 4 seconds for Drive. It doesn't wait if you paused that book on this computer less than a minute ago, or if there's no connection. If the answer arrives later, Runo moves to the newer place and offers Undo, or asks you at the next pause.
+- **If both devices played the same book**: Runo takes the most recent place and offers Undo, or asks you, depending on your choice in Settings. If one device played without knowing about the other's place, Runo always asks, and nothing is picked for you.
+- **Turning it off**: turning sync off removes this computer's files from Drive and keeps everything on your computer. Settings → Sync can also delete everything Runo stored in Drive. Removing Runo's access in your Google account deletes the folder too.
+
 ### Languages
 
 English, Spanish (Español) and Czech (Čeština). Runo follows your Windows language, and you can change it in Settings.
