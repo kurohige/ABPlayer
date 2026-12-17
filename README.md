@@ -41,7 +41,7 @@
 
 ### Listening
 
-- Plays **MP3, M4A, M4B, MP4, OGG, FLAC and WAV**, and opens every book where you left it.
+- Plays **MP3, M4A, M4B, MP4 and OGG**, and opens every book where you left it.
 - **Chapters from anywhere**: embedded M4B/MP4 and MP3 chapters, `.cue` and `.chapters.txt` files beside the audio, or one chapter per file.
 - **Speed** from 0.75× to 3×, a **3-band equalizer** with presets and your own, per-book volume, a **sleep timer**, **A-B repeat** and **bookmarks**.
 - A **mini player** that stays on top of your other windows, and **media keys** that work from the keyboard and from Windows' volume overlay.
@@ -54,7 +54,7 @@
 - **A page for every book**: progress, description and details, your notes and quotes, its files and chapters, your bookmarks.
 - **Collections** with colours, **bulk editing**, and **Combine** or **Split** when a book's files were not grouped the way you want.
 - **Log a book** you heard elsewhere (a library, another app, a CD) so your history is complete.
-- Light and dark themes, six accent colours, a text size setting that scales the whole window, and **Reduce motion**.
+- Light and dark themes, six accent colours, a **season** for the dark theme with its own colours and paintings, a text size setting that scales the whole window, and **Reduce motion**.
 
 ### Tier lists
 
@@ -62,12 +62,13 @@
 - Drag covers between tiers, or rank straight from the library. A book can sit in several lists at different tiers.
 - Rate books on your own axes (story, narration, anything you choose).
 
-### Sync with your phone (Preview)
+### Sync with your phone
 
 - **Continue on your phone where you stopped on the computer**, and back.
-- Your places, your list of books, and each book's details, tags, ratings and tier lists stay in step across your devices. Notes and quotes stay on the device where you wrote them.
+- **Or on another Windows computer.** Two computers connected to the same Google account keep your place between them the same way, free and with no phone needed. Each computer needs its own copy of the audiobook's files.
+- Your places, your list of books, and each book's details, tags, ratings, tier lists and collections stay in step across your devices. Notes and quotes stay on the device where you wrote them.
 - When you listened to the same book on both since they last synced, Runo takes the latest place, or asks you, as you prefer.
-- **It is a preview.** Sync is in a closed preview, so only invited testers can turn it on for now. To be one, [open an issue](https://github.com/kurohige/ABPlayer/issues/new?title=Sync%20tester) titled **Sync tester** (do not put your email address in it; I will reply there and we take it from there privately). Everything else in Runo works without it.
+- **Open to everyone.** Choose Settings → Sync and connect your Google account; no invitation is needed any more. The phone app itself is [still in testing](#runo-on-your-phone). Everything else in Runo works without sync.
 
 #### How sync works
 
@@ -79,7 +80,7 @@
 
 ### Languages
 
-English, Spanish (Español) and Czech (Čeština). Runo follows your Windows language, and you can change it in Settings.
+English, Spanish (Español), Czech (Čeština) and Finnish (Suomi). Runo follows your Windows language, and you can change it in Settings.
 
 ## Screenshots
 
