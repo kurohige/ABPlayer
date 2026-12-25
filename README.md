@@ -51,7 +51,7 @@
 
 - **The Continue card** and **Pick up again** keep your unfinished books in front of you.
 - **Search, sort and filter** by title, author, narrator, series, genre, status, collection and tier. Sort by series to see one shelf per series, in order, with the next book marked.
-- **A page for every book**: progress, description and details, your notes and quotes, its files and chapters, your bookmarks.
+- **A page for every book**: progress, description and details, your notes and quotes, its files and chapters, your bookmarks. Press a bookmark there and the book opens at it.
 - **Collections** with colours, **bulk editing**, and **Combine** or **Split** when a book's files were not grouped the way you want.
 - **Log a book** you heard elsewhere (a library, another app, a CD) so your history is complete.
 - Light and dark themes, six accent colours, a **season** for the dark theme with its own colours and paintings, a text size setting that scales the whole window, and **Reduce motion**.
@@ -130,12 +130,18 @@ English, Spanish (Español), Czech (Čeština) and Finnish (Suomi). Runo follows
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/kurohige/ABPlayer/releases/latest)**. There are two files; pick one:
+In Runo, open **Settings → About → Check for updates**. When a new version is available, a Runo you set up with the installer can update itself: press **Update now**, and Runo downloads the new version, closes, installs it and opens again where you were. Nothing is downloaded or installed until you press it. You can also read the release notes or choose a download in your browser, and the portable version is updated that way. **Check daily** is optional and off by default. **Remind me later** hides the notice for 24 hours.
+
+Runo 2.2.0 and older have no **Update now**: install the newest version yourself one last time.
+
+You can also get the latest version from the **[Releases page](https://github.com/kurohige/ABPlayer/releases/latest)**. There are two files; pick one:
 
 | File | What it is |
 |---|---|
 | `Runo_<version>_x64-setup.exe` | **Installer** (recommended). Adds Runo to the Start menu, with an uninstaller. |
 | `Runo_<version>_portable.exe` | **Portable**. One file, nothing to install; run it from anywhere. |
+
+A third file, `latest.json`, is what **Update now** reads. You do not need it.
 
 - **Needs** Windows 10 or 11, 64-bit.
 - **Windows SmartScreen** may warn the first time, because the app is not code-signed. Choose **More info**, then **Run anyway**.
@@ -156,7 +162,7 @@ Get the latest version from the **[Releases page](https://github.com/kurohige/AB
 - Runo keeps your library, places, notes and settings **on your computer**. It has no account, no ads and no analytics.
 - **With sync on**, Runo uses only **Google Drive's hidden app folder** for Runo (the `drive.appdata` permission). It cannot see, open or change any other file in your Drive. No audio and no file paths leave your computer, and nothing goes to a server of ours: there is none.
 - **Sync is off until you turn it on**, and Settings → Sync can delete everything Runo stored in your Drive.
-- Runo's typefaces and icons are built into the app, so nothing else is sent anywhere.
+- Runo's typefaces and icons are built into the app. Update checks ask GitHub for the latest public release only when you check or enable daily checks. **Update now** downloads the installer from GitHub, only when you press it, and installs it only if it carries Runo's own signature. Neither request includes library data, account details or device identifiers.
 
 ## FAQ
 
@@ -167,7 +173,7 @@ Yes. No trial, no ads, no account. If you want to support it, there is a coffee 
 Not any more. Its predecessor, ABPlayer, was published with its source up to version 1.7.0, and that code is still here under the MIT licence ([below](#the-code-in-this-repository)). Runo 2.0 and later are free to use, but their source is not published.
 
 **Does it need the internet?**
-No. Your audiobooks play from your own disk. Runo goes online only to sync, if you turn sync on.
+No. Your audiobooks play from your own disk. Sync and update checks use the internet when you choose to use them.
 
 **I use ABPlayer. Will my library carry over?**
 Yes. Install Runo over ABPlayer. Runo uses ABPlayer's data folder, so your library, places, bookmarks, ratings and tier lists are there when Runo opens.
